@@ -4,9 +4,11 @@
 Interactive 2-page Sales Dashboard built using Power BI.
 ## Dashboard Preview
 
-![Page 1](Screenshot%202026-11-24%20200813.png)
+### Overview
+![Overview](overview.png)
 
-![Page 2](Screenshot%202026-11-24%20200831.png)
+### Deep Dive
+![Deep Dive](deep%20dive.png)
 
 
 ## Dataset
